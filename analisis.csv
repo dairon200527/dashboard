@@ -1,0 +1,10 @@
+Indiciador,Valor
+Salario Promedio Masculino,4921.0
+Salario Promedio Femenino,5020.0
+Genero con mayor Salario,Female (5020.0)
+Edad Promedio,57
+Salario Promedio,4972
+Mediana Salario,5000
+Desviacion Estantar Salario,2942
+Probabilidad Salario > 8000,19.31931931931932
+Clasificacion Salario,"{'Bajo': 588, 'Medio': 218, 'Alto': 193}"
